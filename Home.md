@@ -22,4 +22,5 @@ Quick-find
 * Find: Check if p and q have the same id.
 * Union: To merge components containing p and q, change all entries whose id equals id[p] to id[q].   
 
-[Quick-find: Java implementation](https://github.com/JianShiUSC/Princeton-University-Algorithm-I/blob/master/week1%20UNION-FIND/QuickFindUF.java)
+[Quick-find: Java implementation](https://github.com/JianShiUSC/Princeton-University-Algorithm-I/blob/master/week1%20UNION-FIND/QuickFindUF.java)   
+Quick-find is too slow
