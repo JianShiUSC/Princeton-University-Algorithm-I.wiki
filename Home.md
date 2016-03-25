@@ -24,3 +24,5 @@ Quick-find
 
 [Quick-find: Java implementation](https://github.com/JianShiUSC/Princeton-University-Algorithm-I/blob/master/week1%20UNION-FIND/QuickFindUF.java)   
 Quick-find is too slow: Union is too expensive. It takes N^2 array accesses to process a sequence of N union commands on N objects.
+
+#### Quick union
